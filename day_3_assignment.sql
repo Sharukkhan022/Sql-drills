@@ -1,9 +1,9 @@
-USE college_db;
+-- USE college_db;
 
 SELECT student_name, branch
 FROM students;
 
-SELECT DISTINCT branch
+SELECT DISTINCT branch --> DISTINCT filter the duplicate values
 FROM students;
 
 SELECT *

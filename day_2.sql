@@ -1,10 +1,10 @@
--- CREATE DATABASE ecommerce;
+-- CREATE DATABASE ecommerce; --> Used to create new database
 
--- SHOW DATABASES;
+-- SHOW DATABASES; --> this show all batabase existed in our system
 
-USE ecommerce;
+-- USE ecommerce; --> we can use a particular database 
 
--- SELECT database();
+-- SELECT database();  --> returns the name of the currently selected (active) database
 
 -- DROP DATABASE IF EXISTS company_db; --> error : beacause it doesn't contain any tables
 
@@ -18,7 +18,7 @@ USE ecommerce;
 --     city VARCHAR(50)
 -- );
 
--- describe customers;
+-- describe customers; --> shows the blueprint / structure of the table like columns name, type, null, etc,...
 -- DESC customers;
 
 -- SHOW TABLES;
@@ -50,9 +50,9 @@ USE ecommerce;
 -- ALTER TABLE customers
 -- DROP COLUMN phone;
 
--- RENAME TABLE customer_details TO customers;
+-- RENAME TABLE customer_details TO customers; --> used to rename the table
 
 -- INSERT INTO customers (customer_id, customer_name, email,age, customer_city)
 -- VALUES (101, 'sharuk', 'sharuk@gmail.com', 32, 'Guntur');
 
-SELECT * FROM customers;
+-- SELECT * FROM customers;
